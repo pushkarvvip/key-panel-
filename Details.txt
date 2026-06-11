@@ -1,0 +1,9 @@
+SQL USERNAME :- NAMAN
+SQL PASSWORD :- NAMAN123
+
+Don't Remove any row in sql
+
+.env path :- app/.env
+
+
+if you post on your channel so please give credit Properly 🙏

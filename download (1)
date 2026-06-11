@@ -1,0 +1,26 @@
+#--------------------------------------------------------------------
+# //Don't remove any line and space
+#--------------------------------------------------------------------
+
+CI_ENVIRONMENT = development
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+
+app.baseURL = 'your panel link /public'
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+
+database.default.hostname = localhost
+database.default.database = database name
+database.default.username = database username 
+database.default.password = database password 
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+
+#--------------------------------------------------------------------
+# //Don't remove any line and space
+#--------------------------------------------------------------------
