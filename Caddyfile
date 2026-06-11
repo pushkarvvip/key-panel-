@@ -1,0 +1,17 @@
+{
+    admin off
+}
+
+:{$PORT:80} {
+    root * /var/www/html/public
+
+    php_fastcgi localhost:9000
+
+    file_server
+
+    encode gzip
+
+    log {
+        output stdout
+    }
+}
