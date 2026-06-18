@@ -1,0 +1,33 @@
+{
+	admin off
+}
+
+:80 {
+	root * /var/www/html/public
+
+	# Security headers
+	header {
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		X-XSS-Protection "1; mode=block"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	# Serve static files directly; fall through to PHP for everything else
+	@static {
+		file
+		path *.css *.js *.ico *.png *.jpg *.jpeg *.gif *.svg *.woff *.woff2 *.ttf *.eot *.map
+	}
+	handle @static {
+		file_server
+	}
+
+	# Route all other requests through CodeIgniter's front controller
+	handle {
+		try_files {path} {path}/ /index.php?{query}
+		php_fastcgi localhost:9000
+	}
+
+	encode gzip
+}
